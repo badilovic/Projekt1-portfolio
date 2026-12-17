@@ -1,0 +1,11 @@
+
+1. Sekcija „Moja vizija“ – dodana na početnu stranicu. Sadrži tekst o profesionalnoj viziji i ciljevima budućeg AI Product Designera. Uređena je pomoću CSS-a, uz posebnu pozadinu, lijevu ivicu i razmake.
+
+2. Efekat pri prelasku mišem preko projektnih kartica – kartice se blago podižu i dobijaju sjenu kada korisnik pređe mišem preko njih. Efekat je izrađen pomoću CSS pseudoklase :hover, transformacije i transition svojstva.
+
+3. Istaknuti projekat – projekat Finora posebno je vizuelno izdvojen pomoću dodatne CSS klase, naglašene ivice i oznake „Izdvojeni projekat“.
+
+
+4. Dugme za direktan kontakt putem e-maila – dodano na blog stranicu pomoću HTML mailto linka i stilizirano CSS-om.
+
+5. Dugme za povratak na vrh stranice – dodano na sve tri HTML stranice pomoću internog HTML linka i ID atributa. Izgled dugmeta uređen je CSS-om, a povratak je omogućen glatkim pomjeranjem.

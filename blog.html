@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog | AI Product Designer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="vrh">
+    <header>
+        <nav class="navigacija">
+            <a href="index.html">AI Product Designer</a>
+
+            <ul class="meni">
+                <li><a href="index.html">Početna</a></li>
+                <li><a href="projekti.html">Projekti</a></li>
+                <li><a href="blog.html" class="aktivna" aria-current="page">Blog</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="blog-uvod">
+            <p class="nadnaslov">IDEJE I INSPIRACIJA</p>
+
+            <h1>Blog o budućnosti digitalnog dizajna</h1>
+
+            <p>
+                Istražujem nove mogućnosti koje donosi umjetna inteligencija
+                i njen utjecaj na način na koji oblikujemo digitalne proizvode.
+                Kroz tekstove dijelim razmišljanja, ideje i saznanja iz svijeta
+                AI tehnologije i dizajna korisničkog iskustva.
+            </p>
+        </section>
+
+        <section class="blog-objave">
+
+            <h2>Najnovije objave</h2>
+
+            <article class="blog-kartica istaknuta">
+
+                <p class="kategorija">UMJETNA INTELIGENCIJA</p>
+
+                <h3>Kako umjetna inteligencija mijenja dizajn digitalnih proizvoda?</h3>
+
+                <time datetime="2036-03-12">12. mart 2036.</time>
+
+                <p>
+                    Umjetna inteligencija mijenja način na koji razmišljamo
+                    o digitalnim proizvodima. Od personalizovanih preporuka
+                    do pametnih asistenata, AI omogućava stvaranje iskustava
+                    koja se prilagođavaju potrebama pojedinačnih korisnika.
+                </p>
+
+                <p>
+                    Ipak, uspješan AI proizvod ne zavisi samo od napredne
+                    tehnologije. Važno je da njegovo korištenje bude
+                    jednostavno, razumljivo i korisno. Upravo zato dizajn
+                    ima ključnu ulogu u povezivanju tehnologije i ljudi.
+                </p>
+
+            </article>
+
+
+            <article class="blog-kartica">
+
+                <p class="kategorija">KORISNIČKO ISKUSTVO</p>
+
+                <h3>Zašto je korisnik uvijek u središtu dobrog dizajna?</h3>
+
+                <time datetime="2036-02-20">20. februar 2036.</time>
+
+                <p>
+                    Dobar digitalni proizvod ne treba samo izgledati
+                    privlačno. Njegova osnovna svrha jeste da riješi
+                    određeni problem i olakša korisniku obavljanje
+                    svakodnevnih zadataka.
+                </p>
+
+                <p>
+                    Razumijevanje potreba, navika i očekivanja korisnika
+                    pomaže dizajnerima da kreiraju intuitivne interfejse.
+                    Kada se korisnik lako snalazi u aplikaciji, tehnologija
+                    postaje prirodan dio njegovog svakodnevnog života.
+                </p>
+
+            </article>
+
+
+            <article class="blog-kartica">
+
+                <p class="kategorija">BUDUĆNOST TEHNOLOGIJE</p>
+
+                <h3>Može li dizajn učiniti umjetnu inteligenciju pristupačnijom?</h3>
+
+                <time datetime="2036-01-08">8. januar 2036.</time>
+
+                <p>
+                    Umjetna inteligencija nudi brojne mogućnosti, ali
+                    njene funkcije ponekad mogu djelovati komplikovano
+                    korisnicima koji nemaju tehničko predznanje.
+                </p>
+
+                <p>
+                    Kroz jednostavan interfejs, jasne informacije i
+                    pažljivo osmišljene interakcije, dizajner može
+                    približiti složene AI funkcije široj publici.
+                    Cilj nije prikazati koliko je tehnologija napredna,
+                    već koliko može biti korisna u stvarnom životu.
+                </p>
+
+            </article>
+
+        </section>
+
+         <section class="kontakt">
+
+            <h2>Stupimo u kontakt</h2>
+
+            <p>
+                Imaš ideju, prijedlog ili želiš razgovarati o mogućoj
+                saradnji? Pošalji poruku putem kontakt forme.
+            </p>
+
+            <form action="#" method="post">
+
+                <fieldset>
+
+                    <legend>Kontakt informacije</legend>
+
+                    <div class="form-grupa">
+                        <label for="ime">Ime i prezime</label>
+                        <input
+                            type="text"
+                            id="ime"
+                            name="ime"
+                            placeholder="Unesi ime i prezime"
+                            required
+                            minlength="3">
+                    </div>
+
+                    <div class="form-grupa">
+                        <label for="email">E-mail adresa</label>
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="ime@example.com"
+                            required>
+                    </div>
+
+                    <div class="form-grupa">
+                        <label for="tema">Tema poruke</label>
+                        <select id="tema" name="tema" required>
+                            <option value="">Odaberi temu</option>
+                            <option value="saradnja">Poslovna saradnja</option>
+                            <option value="projekat">Prijedlog projekta</option>
+                            <option value="pitanje">Pitanje</option>
+                            <option value="ostalo">Ostalo</option>
+                        </select>
+                    </div>
+
+                    <div class="form-grupa">
+                        <label for="datum">Željeni datum kontakta</label>
+                        <input
+                            type="date"
+                            id="datum"
+                            name="datum">
+                    </div>
+
+                    <div class="form-grupa">
+                        <label for="poruka">Poruka</label>
+                        <textarea
+                            id="poruka"
+                            name="poruka"
+                            rows="6"
+                            placeholder="Napiši svoju poruku..."
+                            required
+                            minlength="10"></textarea>
+                    </div>
+
+                    <button type="submit">Pošalji poruku</button>
+
+                </fieldset>
+
+            </form>
+
+            <a href="mailto:designforyou34@gmail.com" class="email-dugme">
+                Pošalji mi e-mail
+            </a>
+        </section>
+        <a href="#vrh" class="povratak-vrh">Povratak na vrh ↑</a>
+    </main>
+
+    <footer>
+
+        <p>© 2036 AI Product Designer. Sva prava zadržana.</p>
+
+        <p>
+            <a href="index.html">Početna</a> |
+            <a href="projekti.html">Projekti</a> |
+            <a href="blog.html">Blog</a>
+        </p>
+
+    </footer>
+</body>
+</html>

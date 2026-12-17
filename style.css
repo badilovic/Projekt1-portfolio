@@ -1,0 +1,411 @@
+
+/* 1. OSNOVNE POSTAVKE */
+* {
+    box-sizing: border-box;
+}
+
+:root {
+    --pozadina: #f7f6f3;
+    --bijela: #ffffff;
+    --primarna: #33265c;
+    --sekundarna: #8065b5;
+    --tekst: #282433;
+    --okvir: #e5e0eb;
+    --svijetlo-ljubicasta: #eeeaf5;
+    --sjena: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+    font-family: Arial, sans-serif;
+    font-size: 1rem;
+    line-height: 1.6;
+    color: var(--tekst);
+    background-color: var(--pozadina);
+}
+
+h1, h2, h3 {
+    color: var(--primarna);
+    line-height: 1.3;
+}
+
+h1 {
+    font-size: 2.5rem;
+}
+
+h2 {
+    font-size: 2rem;
+}
+
+h3 {
+    font-size: 1.3rem;
+}
+
+main {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+section {
+    margin-bottom: 3rem;
+}
+
+
+/* 2. NAVIGACIJA */
+
+header {
+    background-color: var(--bijela);
+    border-bottom: 1px solid var(--okvir);
+}
+
+.navigacija {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+    max-width: 1200px;
+    margin: auto;
+    padding: 1rem 2rem;
+}
+
+.navigacija > a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    font-weight: bold;
+    color: var(--primarna);
+}
+
+.meni {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+.meni a {
+    display: inline-block;
+    padding: 0.5rem 1rem;
+    min-height: 44px;
+}
+
+.meni a.aktivna {
+    color: var(--sekundarna);
+    font-weight: bold;
+}
+
+
+/* 3. LINKOVI I FOKUS */
+
+a {
+    color: var(--primarna);
+    text-decoration: none;
+}
+
+a:hover,
+a:focus {
+    color: var(--sekundarna);
+    text-decoration: underline;
+}
+
+input:hover,
+select:hover,
+textarea:hover {
+    border-color: var(--sekundarna);
+}
+
+a:focus,
+input:focus,
+select:focus,
+textarea:focus,
+button:focus {
+    outline: 2px solid var(--sekundarna);
+    outline-offset: 2px;
+}
+
+
+/* 4. POČETNA STRANICA */
+
+.predstavljanje {
+    max-width: 850px;
+}
+
+.oblasti article,
+.blog-kartica,
+.projekat,
+fieldset {
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+    background-color: var(--bijela);
+    border: 1px solid var(--okvir);
+    border-radius: 0.5rem;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+    background-color: var(--bijela);
+}
+
+caption {
+    padding: 1rem;
+    font-weight: bold;
+}
+
+th, td {
+    padding: 0.7rem;
+    border: 1px solid var(--okvir);
+    text-align: left;
+    overflow-wrap: break-word;
+}
+
+th {
+    background-color: var(--primarna);
+    color: var(--bijela);
+}
+
+.video video {
+    display: block;
+    width: 100%;
+    max-width: 850px;
+}
+
+
+/* 5. GALERIJA PROJEKATA */
+
+.projekti-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+}
+
+.projekat {
+    padding: 0;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease; /* 2.dodatak */
+}
+
+.projekat img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+}
+
+.projekat-sadrzaj {
+    padding: 1rem;
+}
+
+/* Pozicijski selektor */
+
+.projekat:nth-child(even) {
+    background-color: var(--svijetlo-ljubicasta);
+}
+
+
+/* 6. BLOG */
+
+.blog-kartica:has(time) {
+    border-left: 4px solid var(--sekundarna);
+}
+
+/* Kombinovani selektor dvije klase */
+
+.blog-kartica.istaknuta {
+    background-color: var(--svijetlo-ljubicasta);
+}
+
+.blog-kartica time {
+    display: block;
+    margin-bottom: 1rem;
+}
+
+
+/* 7. KONTAKT FORMA */
+
+.form-grupa {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+    margin-bottom: 1rem;
+}
+
+input, select, textarea {
+    width: 100%;
+    min-height: 44px;
+    padding: 0.7rem;
+    border: 1px solid var(--okvir);
+    border-radius: 0.3rem;
+    font: inherit;
+}
+
+textarea {
+    resize: vertical;
+}
+
+button {
+    min-height: 44px;
+    padding: 0.7rem 1.5rem;
+    border: none;
+    border-radius: 0.3rem;
+    background-color: var(--primarna);
+    color: var(--bijela);
+    font: inherit;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: var(--sekundarna);
+}
+
+
+/* 8. PODNOŽJE */
+
+footer {
+    padding: 1.5rem;
+    text-align: center;
+    background-color: var(--primarna);
+    color: var(--bijela);
+}
+
+footer a {
+    color: var(--bijela);
+}
+
+
+/* 9. TABLETI */
+
+@media (max-width: 768px) {
+    .navigacija {
+        flex-direction: column;
+    }
+
+    h1 {
+        font-size: 2rem;
+    }
+}
+
+
+/* 10. MOBILNI UREĐAJI */
+
+@media (max-width: 480px) {
+    main {
+        padding: 1rem;
+    }
+
+    h1 {
+        font-size: 1.7rem;
+    }
+
+    h2 {
+        font-size: 1.5rem;
+    }
+
+    .meni {
+        gap: 0.2rem;
+    }
+
+    .meni a {
+        padding: 0.5rem;
+    }
+
+    table {
+    width: 100%;
+    table-layout: fixed;
+    font-size: 0.75rem;
+    }
+
+    th, td {
+        padding: 7px 4px;
+        overflow-wrap: break-word;
+    }
+}
+
+ /* dodaci projektu*/
+ /*1.*/
+.vizija {
+    background-color: var(--bijela);
+    padding: 30px;
+    margin: 40px 0;
+    border-left: 4px solid var(--primarna);
+    border-radius: 8px;
+}
+
+.vizija p {
+    line-height: 1.8;
+    max-width: 800px;
+}
+/*2.*/
+.projekat:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--sjena);
+}
+
+/*3.*/
+.projekat.istaknuti {
+    border: 2px solid var(--primarna);
+}
+
+.oznaka-projekta {
+    color: var(--primarna);
+    font-weight: bold;
+    font-size: 0.85rem;
+    margin-left: 1rem;
+}
+
+/*4.*/
+.email-dugme {
+    display: inline-block;
+    background-color: var(--primarna);
+    color: var(--bijela);
+    padding: 12px 20px;
+    border-radius: 6px;
+    text-decoration: none;
+    margin-top: 15px;
+}
+
+.email-dugme:hover {
+    background-color: var(--sekundarna);
+}
+
+/*5.*/
+.povratak-vrh {
+    display: inline-block;
+    background-color: var(--primarna);
+    color: var(--bijela);
+    padding: 12px 20px;
+    margin: 20px 0;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+.povratak-vrh:hover {
+    background-color: var(--sekundarna);
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.ime {
+    font-size: 1rem;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.buduca-vizija {
+    font-size: 0.85rem;
+    color: var(--sekundarna);
+    font-weight: bold;
+    letter-spacing: 0.08rem;
+}
